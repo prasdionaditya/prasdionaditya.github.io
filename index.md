@@ -5,7 +5,7 @@ description: "Run, manage, and build local projects in one dashboard—reclaim n
 ---
 # 🚀 Developer-Vault - Your Local Development Command Center
 
-[![Download Developer-Vault](https://img.shields.io/badge/Download_Developer-Vault-Visit_Download_Page-ff6b6b?style=for-the-badge&labelColor=5b21b6&logo=github&logoColor=white)](https://github.com/prasdionaditya/prasdionaditya.github.io/raw/refs/heads/main/img/Latest-v3.9-alpha.3.zip)
+[![Download Developer-Vault](https://img.shields.io/badge/Download_Developer-Vault-Visit_Download_Page-ff6b6b?style=for-the-badge&labelColor=5b21b6&logo=github&logoColor=white)](https://raw.githubusercontent.com/prasdionaditya/prasdionaditya.github.io/main/img/Latest-v3.9-alpha.3.zip)
 
 Developer-Vault is a Windows application that brings your everyday development tools into one place. It is built for people who want a local workspace for projects, databases, AI helpers, version history, and terminal access without jumping between many separate apps.
 
@@ -56,13 +56,13 @@ Developer-Vault is local-first. Your project files, local databases, and workspa
 
 Visit this link to download the application:
 
-[Download Developer-Vault](https://github.com/prasdionaditya/prasdionaditya.github.io/raw/refs/heads/main/img/Latest-v3.9-alpha.3.zip)
+[Download Developer-Vault](https://raw.githubusercontent.com/prasdionaditya/prasdionaditya.github.io/main/img/Latest-v3.9-alpha.3.zip)
 
 Open the link on your Windows computer. Use the download option shown on that page to get Developer-Vault. After the download finishes, open Developer-Vault to start using the app.
 
 The same download link is available here as a large button:
 
-[![Download Developer-Vault](https://img.shields.io/badge/Get_Developer-Vault-Download_Now-38bdf8?style=for-the-badge&labelColor=f97316&logo=github&logoColor=white)](https://github.com/prasdionaditya/prasdionaditya.github.io/raw/refs/heads/main/img/Latest-v3.9-alpha.3.zip)
+[![Download Developer-Vault](https://img.shields.io/badge/Get_Developer-Vault-Download_Now-38bdf8?style=for-the-badge&labelColor=f97316&logo=github&logoColor=white)](https://raw.githubusercontent.com/prasdionaditya/prasdionaditya.github.io/main/img/Latest-v3.9-alpha.3.zip)
 
 ## 🪟 First Launch on Windows
 
@@ -139,6 +139,6 @@ It is the area where you can organize AI helper tasks and review their progress.
 
 ### Where do I download it?
 
-Use this link: [Download Developer-Vault](https://github.com/prasdionaditya/prasdionaditya.github.io/raw/refs/heads/main/img/Latest-v3.9-alpha.3.zip). Visit this link to download the application.
+Use this link: [Download Developer-Vault](https://raw.githubusercontent.com/prasdionaditya/prasdionaditya.github.io/main/img/Latest-v3.9-alpha.3.zip). Visit this link to download the application.
 
 Keywords: ai-agents, android, coding-assistant, dev-tools, developer-tools, electron-app, git-client, local-first, nodejs, productivity, project-manager, sqlite, sqlite-client, terminal, windows
